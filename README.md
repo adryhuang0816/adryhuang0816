@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Audrey Huang
 
-<!--
-**adryhuang0816/adryhuang0816** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the COO of Pantheon, where we're building the hiring pipeline for early talent, starting with free Portals where school debate clubs practice and compete.
 
-Here are some ideas to get you started:
+**What I'm building**
+- **[Pantheon](https://pantheonprep.com):** I built the Portal's 20-lesson debate curriculum and student drills, and I ship features to it, including Congress drills on real rounds and club events, roles, and grading.
+- **Zeus:** Pantheon's product that turns competition results into one rating recruiters can search.
+- **[adryhuang.com](https://adryhuang.com):** my personal site, which I built and deployed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Outside of code**
+- iCivics Carnegie Youth Fellow, 2026-27
+- Congressional Debate: Tournament of Champions finalist as a freshman, 3rd at Stanford 2026
+- I write *Loaded*, a Substack about guns and American identity
+
+**Find me:** [audreyhuang.com](https://audreyhuang.com) · [Instagram](https://www.instagram.com/adryhuang/) · [LinkedIn](https://www.linkedin.com/in/adryhuang)
