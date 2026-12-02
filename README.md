@@ -12,4 +12,4 @@ I'm the COO of Pantheon, where we're building the hiring pipeline for early tale
 - Congressional Debate: Tournament of Champions finalist as a freshman, 3rd at Stanford 2026
 - I write *Loaded*, a Substack about guns and American identity
 
-**Find me:** [audreyhuang.com](https://audreyhuang.com) · [Instagram](https://www.instagram.com/adryhuang/) · [LinkedIn](https://www.linkedin.com/in/adryhuang)
+**Find me:** [adryhuang.com](https://adryhuang.com) · [Instagram](https://www.instagram.com/adryhuang/) · [LinkedIn](https://www.linkedin.com/in/adryhuang)
